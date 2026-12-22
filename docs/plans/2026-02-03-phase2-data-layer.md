@@ -36,7 +36,7 @@ def test_adapter_has_data_dir(mock_adapter):
 
 **Step 2: Run test to verify it fails**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_platform.py::test_adapter_has_default_model tests/test_platform.py::test_adapter_has_data_dir -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_platform.py::test_adapter_has_default_model tests/test_platform.py::test_adapter_has_data_dir -v`
 Expected: FAIL with AttributeError
 
 **Step 3: Update MockAdapter in conftest.py**
@@ -75,7 +75,7 @@ def data_dir(self) -> Path:
 
 **Step 5: Run tests to verify they pass**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_platform.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_platform.py -v`
 Expected: ALL PASS
 
 **Step 6: Commit**
@@ -155,7 +155,7 @@ class TestGraphStats:
 
 **Step 2: Run test to verify it fails**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_memory/test_models.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_memory/test_models.py -v`
 Expected: FAIL with ImportError
 
 **Step 3: Create memory models**
@@ -232,7 +232,7 @@ __all__ = ["Entity", "GraphStats", "MemoryItem", "Relation"]
 
 **Step 4: Run tests to verify they pass**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_memory/test_models.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_memory/test_models.py -v`
 Expected: ALL PASS
 
 **Step 5: Commit**
@@ -338,7 +338,7 @@ class TestGraphStore:
 
 **Step 2: Run test to verify it fails**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_memory/test_graph_store.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_memory/test_graph_store.py -v`
 Expected: FAIL with ImportError
 
 **Step 3: Create graph store**
@@ -488,7 +488,7 @@ class GraphStore:
 
 **Step 4: Run tests to verify they pass**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_memory/test_graph_store.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_memory/test_graph_store.py -v`
 Expected: ALL PASS
 
 **Step 5: Commit**
@@ -602,7 +602,7 @@ class TestEpisodicMemory:
 
 **Step 2: Run test to verify it fails**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_vector/test_episodic.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_vector/test_episodic.py -v`
 Expected: FAIL with ImportError
 
 **Step 3: Create episodic memory**
@@ -747,7 +747,7 @@ __all__ = ["EpisodicMemory", "VectorClient"]
 
 **Step 4: Run tests to verify they pass**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_vector/test_episodic.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_vector/test_episodic.py -v`
 Expected: ALL PASS
 
 **Step 5: Commit**
@@ -874,7 +874,7 @@ class TestConsolidator:
 
 **Step 2: Run test to verify it fails**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_memory/test_consolidator.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_memory/test_consolidator.py -v`
 Expected: FAIL with ImportError
 
 **Step 3: Create consolidator**
@@ -1041,7 +1041,7 @@ class Consolidator:
 
 **Step 4: Run tests to verify they pass**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest tests/test_memory/test_consolidator.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest tests/test_memory/test_consolidator.py -v`
 Expected: ALL PASS
 
 **Step 5: Commit**
@@ -1153,7 +1153,7 @@ def consolidate(ctx: click.Context) -> None:
 
 **Step 2: Run full test suite**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest -v`
 Expected: ALL PASS
 
 **Step 3: Commit**
@@ -1191,7 +1191,7 @@ __all__ = [
 
 **Step 2: Verify no import errors**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -c "from nebulus_core.memory import Consolidator, GraphStore, Entity, Relation, MemoryItem, GraphStats; print('OK')"`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -c "from nebulus_core.memory import Consolidator, GraphStore, Entity, Relation, MemoryItem, GraphStats; print('OK')"`
 Expected: `OK`
 
 **Step 3: Commit**
@@ -1434,7 +1434,7 @@ git commit -m "feat: create PrimeAdapter with entry point registration"
 
 **Step 1: Run nebulus-core full test suite**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && python -m pytest -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && python -m pytest -v`
 Expected: ALL PASS
 
 **Step 2: Run nebulus-prime adapter test**
@@ -1446,7 +1446,7 @@ Expected: ALL PASS
 
 Run:
 ```bash
-cd /home/jlwestsr/projects/west_ai_labs/nebulus-core
+cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core
 python -c "
 from nebulus_core.memory import Consolidator, GraphStore, Entity, Relation, MemoryItem, GraphStats
 from nebulus_core.vector import VectorClient, EpisodicMemory

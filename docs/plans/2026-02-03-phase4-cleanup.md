@@ -12,7 +12,7 @@
 
 ## Repo Paths
 
-- **Core:** `/home/jlwestsr/projects/west_ai_labs/nebulus-core`
+- **Core:** `/home/jlwestsr/projects/west_ai_labs/products/nebulus-core`
 - **Prime:** `/home/jlwestsr/projects/west_ai_labs/nebulus`
 - **Edge:** `/home/jlwestsr/projects/west_ai_labs/nebulus_edge`
 
@@ -75,7 +75,7 @@ class TestFactories:
 
 **Step 2: Run test to verify it fails**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && source venv/bin/activate && pytest tests/test_testing/test_factories.py -v`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && source venv/bin/activate && pytest tests/test_testing/test_factories.py -v`
 Expected: FAIL — `ModuleNotFoundError: No module named 'nebulus_core.testing.factories'`
 
 **Step 3: Write minimal implementation**
@@ -1066,7 +1066,7 @@ Replace direct httpx/chromadb usage with LLMClient/VectorClient."
 **Step 1: Run core tests**
 
 ```bash
-cd /home/jlwestsr/projects/west_ai_labs/nebulus-core
+cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core
 source venv/bin/activate
 pytest && black --check src/ tests/ && flake8 src/ tests/
 ```
@@ -1130,7 +1130,7 @@ Both should already say `0.1.0`.
 **Step 2: Create annotated tag**
 
 ```bash
-cd /home/jlwestsr/projects/west_ai_labs/nebulus-core
+cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core
 git tag -a v0.1.0 -m "v0.1.0: First release of nebulus-core
 
 Includes:

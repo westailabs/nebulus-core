@@ -8,9 +8,9 @@
 
 **Tech Stack:** Python 3.10+, Pydantic, pandas, sqlite3, networkx, chromadb (via VectorClient), httpx (via LLMClient), pyyaml, pytest
 
-**Source:** All modules extracted from `/home/jlwestsr/projects/west_ai_labs/nebulus-edge/intelligence/`
+**Source:** All modules extracted from `/home/jlwestsr/projects/west_ai_labs/products/nebulus-edge/intelligence/`
 
-**Destination:** `/home/jlwestsr/projects/west_ai_labs/nebulus-core/src/nebulus_core/intelligence/`
+**Destination:** `/home/jlwestsr/projects/west_ai_labs/products/nebulus-core/src/nebulus_core/intelligence/`
 
 **Key refactoring rules:**
 - Replace `from typing import Dict, List, Optional, Set, Any` with built-in generics (`dict`, `list`, `set`) and `X | None`
@@ -49,7 +49,7 @@ Create `src/nebulus_core/intelligence/templates/__init__.py`:
 
 **Step 3: Install updated deps**
 
-Run: `cd /home/jlwestsr/projects/west_ai_labs/nebulus-core && ./venv/bin/pip install -e ".[dev]"`
+Run: `cd /home/jlwestsr/projects/west_ai_labs/products/nebulus-core && ./venv/bin/pip install -e ".[dev]"`
 
 **Step 4: Commit**
 
